@@ -1,5 +1,7 @@
 To make a commit you will need to follow the next rules, which represent the basic structure to make a standard commiting guideline. 
 
+[Quick guide of git and github](https://github.com/WorkshopTechnology/Materiales/blob/master/Talleres/Git/Page1.md)
+
 ### Commit Rules
 * What user stories this affects?
 <br>You will need to tag the user story with the following [User Story Number + User Stort Name]
