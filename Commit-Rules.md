@@ -1,1 +1,11 @@
-nice 
+To make a commit you will need to follow the next rules, which represent the basic structure to make a standard commiting guideline. 
+
+### Commit Rules
+* What user stories this affects?
+You will need to tag the user story with the following [User Story Number + User Stort Name]
+* What does this PR do?
+When making a pull-request you'll need describe what the PR implements to the system.
+* What could affect
+Consider describing the effects that it could cause to the system
+* Does this add new dependencies? (Y/N)
+If you added a new dependency then it will neccesary to notify the team of its implementation
