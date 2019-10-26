@@ -13,4 +13,4 @@ In this repository we will sub-divide the project by three different teams, whic
 
 ***
 Basic rules:
-[- Commit Rules](https://github.com/EyderACM/balsbot-endgame/wiki/Commit-Rules)
+* [Commit Rules](https://github.com/EyderACM/balsbot-endgame/wiki/Commit-Rules)
